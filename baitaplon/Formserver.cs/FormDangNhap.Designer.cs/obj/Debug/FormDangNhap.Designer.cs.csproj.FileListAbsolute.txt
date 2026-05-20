@@ -1,0 +1,2 @@
+C:\baitaplon\Formserver.cs\FormDangNhap.Designer.cs\obj\Debug\FormDangNhap.Designer.cs.csproj.AssemblyReference.cache
+C:\baitaplon\Formserver.cs\FormDangNhap.Designer.cs\obj\Debug\FormDangNhap.Designer.cs.csproj.CoreCompileInputs.cache

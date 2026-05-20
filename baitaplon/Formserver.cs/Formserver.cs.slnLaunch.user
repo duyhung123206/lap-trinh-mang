@@ -1,0 +1,27 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Formserver.cs\\Formserver.cs.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Fromclient.cs\\Fromclient.cs.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "FormDangNhap.cs\\FormDangNhap.cs.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "FormDangNhap.Designer.cs\\FormDangNhap.Designer.cs.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TaiKhoanStore.cs\\TaiKhoanStore.cs.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

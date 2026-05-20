@@ -1,0 +1,2 @@
+C:\baitaplon\FromServer\FromClient\obj\Debug\FromClient.csproj.AssemblyReference.cache
+C:\baitaplon\FromServer\FromClient\obj\Debug\FromClient.csproj.CoreCompileInputs.cache

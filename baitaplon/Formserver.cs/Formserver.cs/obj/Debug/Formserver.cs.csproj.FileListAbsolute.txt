@@ -1,0 +1,8 @@
+C:\baitaplon\Formserver.cs\Formserver.cs\obj\Debug\Formserver.cs.csproj.AssemblyReference.cache
+C:\baitaplon\Formserver.cs\Formserver.cs\obj\Debug\Formserver.cs.csproj.CoreCompileInputs.cache
+C:\baitaplon\Formserver.cs\Formserver.cs\bin\Debug\Formserver.cs.exe.config
+C:\baitaplon\Formserver.cs\Formserver.cs\bin\Debug\Formserver.cs.exe
+C:\baitaplon\Formserver.cs\Formserver.cs\bin\Debug\Formserver.cs.pdb
+C:\baitaplon\Formserver.cs\Formserver.cs\obj\Debug\Formserver.cs.exe
+C:\baitaplon\Formserver.cs\Formserver.cs\obj\Debug\Formserver.cs.pdb
+C:\baitaplon\Formserver.cs\Formserver.cs\obj\Debug\Formserver.cs.exe.config

@@ -1,0 +1,2 @@
+C:\baitaplon\Formserver.cs\TaiKhoanStore.cs\obj\Debug\TaiKhoanStore.cs.csproj.AssemblyReference.cache
+C:\baitaplon\Formserver.cs\TaiKhoanStore.cs\obj\Debug\TaiKhoanStore.cs.csproj.CoreCompileInputs.cache
